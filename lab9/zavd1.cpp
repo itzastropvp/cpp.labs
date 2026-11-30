@@ -1,6 +1,5 @@
 #include <iostream>
 #include <algorithm>
-#include <cmath>
 using namespace std;
 double task1(int a[4]) {
     int max = a[0];
